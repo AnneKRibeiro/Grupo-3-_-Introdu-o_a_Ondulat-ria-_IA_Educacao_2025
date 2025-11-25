@@ -1,0 +1,1 @@
+# Grupo-3-_-Introdu-o_a_Ondulat-ria-_IA_Educacao_2025
